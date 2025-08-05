@@ -1,0 +1,19 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "life before death",
+      "important": false
+    },
+    {
+      "id": "2",
+      "content": "strength before weakness",
+      "important": false
+    },
+    {
+      "id": "3",
+      "content": "journey before destination",
+      "important": true
+    }
+  ]
+}
